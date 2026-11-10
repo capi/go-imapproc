@@ -1,4 +1,4 @@
 - You run in a devcontainer. Ask the user to install additional tools you need.
 - Avoid adding new dependencies without permission.
 - Load the `go-project-workflow` skill for guidance on building, testing, and quality checks.
-- Prefix git commits with your agent's name, e.g. "OpenCode: The change". Use short commit messages. Explain details in body.
+- Attribute agent-authored commits with a trailing `Co-authored-by: <Model Display Name> <model-slug@harness-domain>` line, separated from the body by a blank line. Use short commit messages. Explain details in body.
