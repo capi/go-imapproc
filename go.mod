@@ -1,6 +1,6 @@
 module github.com/capi/go-imapproc
 
-go 1.25.12
+go 1.27.3
 
 require (
 	github.com/emersion/go-imap/v2 v2.0.0-beta.8
